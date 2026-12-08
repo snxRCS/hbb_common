@@ -22,6 +22,7 @@ pub mod udp;
 pub use env_logger;
 pub use log;
 pub mod bytes_codec;
+pub mod caller_proof;
 pub use anyhow::{self, bail};
 pub use futures_util;
 pub mod config;

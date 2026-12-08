@@ -1,3 +1,7 @@
 /target
 **/*.rs.bk
 Cargo.lock
+
+# IT-Krug Fernwartung build-time secrets (see build.rs / .env.example).
+# Real values live only in this local, never-committed .env file.
+.env
